@@ -16,12 +16,12 @@ This is the most common problem we see when we play vox populi on localizated in
 
 ## So how Localization Fix for Vox Populi helps to solve these problems?
 
-**What this mod does**
+### What this mod does
 * update the strings that needs an update. Ex: Policies, beliefs, Leader traits, etc. So that information is showing properly.
 * insert 2824 missing strings on V.3 (close to 50% of what is missing)
 * delete some unused content (like cargoship mod, and other stuff that still in vox populi but is not being used anymore, this optimize a bit the resources required to run the game)
 * Optimize a lot of the database work
 * Provides a framework for translators, mostly files have been reordered to make easier for translators.
-**What this mods doesn't do**
+### What this mods doesn't do
 * Don't change anything on how works the game or vox populi mods, changes are only for data displaying. AI will be the same and all systems in game will be the same.
 * Doesn't translate the game, will show texts in english for vox populi data and core data in your language. Excepting for the package "Spanish translation" which have translations ready.
