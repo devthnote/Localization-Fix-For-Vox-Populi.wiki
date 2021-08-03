@@ -15,6 +15,8 @@ If you want to install only the Localization Fix you can download from this **[G
 
 But if you want to install the Spanish translations, is better to download the files from this repo, by clicking on "**code**" button and then "**download zip**". This will download the entire repo, the folder you need is "**Spanish/VP_Latino**". You can delete all folders after take off this one. You can also use the package on **[Google Drive Folder](https://drive.google.com/drive/folders/1VMnT7lwdIiSi1ZD_-baBpQ7M9xM-OIZw)**, the difference is that I'm uploading new translations every weekend, so regarding translations this repository will be more updated.
 
+_**Note:** If you want to know if there are new translations just see the commit message for ex: "Updated to V.x" means that there are no differences with the package on GDrive, if you see any other message is because some files are more updated than the ones on GDrive._
+
 ## Install
 1. **Clean your database cache** by deleting this folder (or its content): _C://Users/your_user/My Documents/My Games/Sid Meier's Civilization 5/cache_
 2. **If you have already installed prior versions of LFFVP (v1 or v2) delete that folder too**: _C://Users/your_user/My Documents/My Games/Sid Meier's Civilization 5/MODS/LFFVP_
